@@ -18,7 +18,7 @@ updates:
   schedule:
     interval: weekly
     day: wednesday
-    time: 04:00
+    time: '04:00'
     timezone: Etc/UTC
   open-pull-requests-limit: 5
 - package-ecosystem: pip
